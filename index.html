@@ -44,12 +44,12 @@
       <a class="navbar-item" href="#method" style="color: #fff; border-bottom: 0px solid #fff;">
         Method Overview
       </a>
-      <a class="navbar-item" href="#benchmark" style="color: #fff; border-bottom: 0px solid #fff;">
+      <!-- <a class="navbar-item" href="#benchmark" style="color: #fff; border-bottom: 0px solid #fff;">
         Benchmark Tasks 
-      </a>
-      <a class="navbar-item" href="#simreal" style="color: #fff; border-bottom: 0px solid #fff;">
+      </a> -->
+      <!-- <a class="navbar-item" href="#simreal" style="color: #fff; border-bottom: 0px solid #fff;">
         Sim2Real
-      </a>
+      </a> -->
       <a class="navbar-item" href="#results" style="color: #fff; border-bottom: 0px solid #fff;">
         Results
       </a>
@@ -64,42 +64,37 @@
     <div class="container is-max-desktop">
       <div class="columns is-centered">
         <div class="column has-text-centered">
-          <h1 class="title is-1 publication-title">FSPO: Few-Shot Preference Optimization of Synthetic Preference Data in LLMs Elicits Effective Personalization to Real Users</h1>
+          <h1 class="title is-2 publication-title">Learning to Discover Abstractions for LLM Reasoning</h1>
           <div class="is-size-5 publication-authors">
             <span class="author-block">
-              <a href="https://asap7772.github.io/">Anikait Singh</a><sup>1,&#x2756</sup>,
+              <a href="https://cohenqu.github.io/">Yuxiao Qu</a><sup>1,&#x2756</sup>,
             </span>
             <span class="author-block">
-              <a href="https://sherylhsu.com/">Sheryl Hsu</a><sup>1,&#x2756</sup>,
+              <a href="https://asap7772.github.io/">Anikait Singh</a><sup>2,&#x2756</sup>,
             </span>
             <span class="author-block">
-              <a href="https://www.kylehsu.org/">Kyle Hsu</a><sup>1</sup>,
+              <a href="https://yoonholee.com/">Yoonho Lee</a><sup>2,&#x2756</sup>,
             </span>
             <span class="author-block">
-              <a href="https://ericmitchell.ai/">Eric Mitchell</a><sup>1,4</sup>,
+              <a href="https://ars22.github.io/">Amrith Setlur</a><sup>1</sup>,
             </span>
             <br/>
             <span class="author-block">
-              <a href="https://cs.stanford.edu/~ermon/">Stefano Ermon,</a><sup>1</sup>
+              <a href="https://cs.stanford.edu/~ermon/">Ruslan Salakhutdinov,</a><sup>1</sup>
             </span>
             <span class="author-block">
-              <a href="https://thashim.github.io/">Tatsunori Hashimoto</a><sup>1</sup>,
+              <a href="https://ai.stanford.edu/~cbfinn/">Chelsea Finn</a><sup>2</sup>,
             </span>
             <span class="author-block">
-              <a href="https://architsharma97.github.io/">Archit Sharma</a><sup>1,2,&#x25C6</sup>,
-            </span>
-            <span class="author-block">
-              <a href="https://ai.stanford.edu/~cbfinn/">Chelsea Finn</a><sup>1,&#x25C6</sup>
+              <a href="https://architsharma97.github.io/">Aviral Kumar</a><sup>1</sup>
             </span>
           </div>
 
           <div class="is-size-5 publication-authors">
-            <span class="author-block"><sup>1</sup>Stanford University</span>
-            <span class="author-block"><sup>2</sup>Google DeepMind</span>
-            <span class="author-block"><sup>3</sup>OpenAI</span>
+            <span class="author-block"><sup>1</sup>Carnegie Mellon University</span>
+            <span class="author-block"><sup>2</sup>Stanford University</span>
             <br/>
             <span class="author-block"><sup>&#x2756</sup>Equal Contribution</span>
-            <span class="author-block"><sup>&#x25C6</sup>Equal Advising</span>
           </div>
 
           <div class="is-size-5 publication-authors">
@@ -161,33 +156,12 @@
 <section class="hero teaser">
   <div class="container is-max-desktop">
     <div class="hero-body">
-    <img src="./static/images/main_fig_v5.jpg"
+    <img src="./static/images/hint_category_2.png"
       alt="Teaser image."
       class="teaser-image"/>
       <h2 class="subtitle has-text-centered">
-        As language models increasingly interact with a diverse user base, it becomes important for models to generate responses 
-        that align with individual user preferences. Few-Shot Preference Optimization (FSPO) is a meta-learning framework that 
-        leverages the strong in-context learning capabilities of an LLM to capture the diversity of human preferences. We additionally
-        study crucial design decision to allow for effective transfer from synthetic to real users through synthetic preference data.
+        This paper presents RL for Abstraction Discovery (RLAD), a multi-agent RL method for LLMs to discovers novel "reasoning abstractions" to guide problem solving. This approach can improve the diversity of reasoning strategies explored and steer solution-generators towards useful parts of the solution space for harder problem settings where exploration is required.
       </h2>
-    </div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="container is-max-desktop">
-    <!-- Abstract. -->
-    <div class="columns is-centered has-text-centered">
-      <div class="box" style="background-color:#FFE8B3">
-      <h2 class="title is-3" id="contributions">Contributions</h2>
-      <div class="content has-text-justified">
-        <p>
-          <ul>
-            <li><strong>Preference Optimization Framework:</strong> We propose Few-Shot Preference Optimization (FSPO), a meta-learning framework that leverages the strong in-context learning capabilities of LLMs to capture the diversity of human preferences</li>
-            <li><strong>Sim2Real (Synthetic Preference Data):</strong> We study crucial design decisions to allow for effective transfer to real human participants through synthetic preference data in a <strong>controlled human study</strong></li>
-            <li><strong>Personalization Benchmark:</strong> We propose a benchmark consisting of 3 domains, where personalization can be studied: (1) Reviews, (2) Explain Like I'm X (ELIX), and (3)
-              Roleplay, with effective transferability to a real human-study</li>
-      </div>
     </div>
   </div>
 </section>
@@ -205,17 +179,16 @@
         <h2 class="title is-3" id="abstract">Abstract</h2>
         <div class="content has-text-justified">
           <p>
-            Effective personalization of LLMs is critical for a broad range of user-interfacing applications such as virtual assistants 
-            and content curation. Inspired by the strong in-context learning capabilities of LLMs, we propose Few-Shot 
-            Preference Optimization (FSPO), which reframes reward modeling as a meta-learning problem. Under this framework, an LLM learns to 
-            quickly adapt to a user via a few labeled preferences from that user, constructing a personalized reward function for them. 
-            Additionally, since real-world preference data is scarce and challenging to collect at scale, we propose careful design choices to 
-            construct synthetic preference datasets for personalization, generating over 1M synthetic personalized preferences using publicly available 
-            LLMs. In particular, to successfully transfer from synthetic data to real users, we find it crucial for the data to exhibit both high 
-            diversity and coherent, self-consistent structure. We evaluate FSPO on personalized open-ended generation for up to 1,500 synthetic users 
-            across across three domains: movie reviews, pedagogical adaptation based on educational background, and general question answering, 
-            along with a controlled human study. Overall, FSPO achieves an 87% Alpaca Eval winrate on average in generating responses that are 
-            personalized to synthetic users and a 72% winrate with real human users in open-ended question answering. 
+            Effective reasoning often requires going beyond pattern matching or memorization of solutions to identify and implement ``algorithmic procedures'' that can be used to deduce answers to hard problems. 
+            These algorithmic procedures consist of reusable primitives, intermediate results, or procedures that themselves can be applied across many problems. 
+            While current methods of RL post-training on long chains of thought ultimately desire to uncover this kind of algorithmic behavior, 
+            their sensitivity to benchmarks and the brittle and locally optimal nature of strategies learned by these systems suggest that this is far from a fulfilled promise. 
+            To instantiate this, we introduce abstractions: concise natural language descriptions of procedural and factual knowledge that guide the model toward successful 
+            reasoning strategies. We train models to be capable of proposing several useful abstractions given a problem, followed by RL training that incentivizes building 
+            a solution while using the information provided by these abstractions. This results in a two-agent cooperative RL training paradigm, RLAD (RL for Abstraction Discovery), 
+            that jointly trains an abstraction generator and an abstraction-conditioned solution generator. This bi-level setup effectively enables structured exploration, 
+            decouples learning signals pertaining to abstraction proposal and solution generation, and improves generalization to harder problems, 
+            analogous to what we would expect from hierarchical RL. Empirically, RLAD improves performance on challenging math benchmarks.
           </p>
         </div>
       </div>
